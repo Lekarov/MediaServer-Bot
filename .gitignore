@@ -1,0 +1,41 @@
+# Secrets et données — ne jamais publier
+.env
+.env.*
+!.env.example
+data/
+*.avant-*
+*.bak
+*.log
+
+# Python / systèmes
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+
+# Private machine data must stay local
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+*.dmp
+*.local.*
+*credentials*.json
+*token*.json
+owner.json
+appdata_org.local.txt
+catalogue_base_url.local.txt
+
+# Reproducible generated files stay local
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*client_secret*.json
+cookies*.json
+*.session
